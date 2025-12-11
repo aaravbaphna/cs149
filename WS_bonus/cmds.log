@@ -14,20 +14,5 @@
  1014  git add .
  1015  wget -O out.pdf https://tinyurl.com/yy94jltt
  1016  ls -latr
- 1017  PATH=$PATH:/usr/local/opt/riscv-gnu-toolchain/bin
- 1018  brew install qemu
- 1019  qemu-system-riscv64 --version
- 1020  cd xv6-labs-2023
- 1021  make qemu
- 1022  ls
- 1023  cd user
- 1024  cd sleep.c
- 1025  ls
- 1026  ./grade-lab-util sleep
- 1027  sleep 10
- 1028  make grade
- 1029  cd
- 1030  cd xv6-labs-2023
- 1031  make qemu
- 1032  sleep 10
+
 
