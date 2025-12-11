@@ -1,0 +1,16 @@
+ 1009  PATH=$PATH:/usr/local/opt/riscv-gnu-toolchain/bin
+ 1010  brew install qemu
+ 1011  qemu-system-riscv64 --version
+ 1012  cd xv6-labs-2023
+ 1013  make qemu
+ 1014  ls
+ 1015  cd user
+ 1016  cd sleep.c
+ 1017  ls
+ 1018  ./grade-lab-util sleep
+ 1019  sleep 10
+ 1020  make grade
+ 1021  cd
+ 1022  cd xv6-labs-2023
+ 1023  make qemu
+ 1024  sleep 10
