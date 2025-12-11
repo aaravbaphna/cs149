@@ -1,0 +1,16 @@
+ 1001  pwd
+ 1002  cd
+ 1003  cd Desktop
+ 1004  ls -latr
+ 1005  mkdir cs149
+ 1006  cd cs149
+ 1007  git init
+ 1008  git remote add origin https://github.com/aaravbaphna/cs149.git
+ 1009  git config --global user.email "aarav.baphna@gmail.com"
+ 1010  it config --global user.name "aaravbaphna"
+ 1011  git config --global user.name "aaravbaphna"
+ 1012  mkdir WS_bonus
+ 1013  cd WS_bonus
+ 1014  git add .
+ 1015  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1016  ls -latr
